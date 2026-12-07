@@ -3,7 +3,7 @@
   "id": "wu-bing-rui",
   "name": "吳秉叡",
   "sortOrder": 0,
-  "primaryColor": "#14c64d",
+  "primaryColor": "#1eae4c",
   "portrait": "images/politicians/wu-bing-rui.webp",
   "portraitCredit": "AI 生成插畫（使用者提供）",
   "portraitLicense": "供本專案本機展示；公開發布前確認使用權",

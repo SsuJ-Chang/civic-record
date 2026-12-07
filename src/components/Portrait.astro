@@ -1,9 +1,9 @@
 ---
 import {withBase} from '../lib/paths';
-interface Props {name:string;portrait?:string|null}
-const {name,portrait}=Astro.props;
+interface Props {name:string;portrait?:string|null;primaryColor?:string|null}
+const {name,portrait,primaryColor}=Astro.props;
 ---
-<div class="portrait">
+<div class="portrait" style={primaryColor ? `background-color:${primaryColor}` : undefined}>
 {portrait ? <img src={withBase(portrait)} alt={name+'人物頭像'} width="800" height="1000" loading="lazy"/> :
 <svg viewBox="0 0 100 100" role="img" aria-label="尚未提供人物照片"><circle cx="50" cy="29" r="19" fill="currentColor"/><path d="M14 91V80a36 36 0 0 1 72 0v11Z" fill="currentColor"/></svg>}
 </div>

@@ -30,9 +30,10 @@ const canonical=Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefined
     </a>
     <div class="header-controls">
       <a class="small" href={withBase('/search/')} aria-label="站內搜尋">搜尋</a>
-      <select id="theme" aria-label="顯示主題">
-        <option value="system">系統主題</option><option value="light">淺色</option><option value="dark">深色</option>
-      </select>
+      <button id="theme" class="theme-toggle" type="button" aria-label="切換至深色模式" title="切換至深色模式">
+        <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.2A8.5 8.5 0 0 1 10.8 3.1 8.5 8.5 0 1 0 20.9 13.2Z"/></svg>
+        <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+      </button>
     </div>
   </div>
   <nav class="container" aria-label="主要導覽">
@@ -42,13 +43,19 @@ const canonical=Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefined
 <main class="container main" id="main"><slot/></main>
 <footer><div class="container footer-inner"><span>{site.name} · {site.subtitle}</span><span>個人維護 · 非完整收錄 · <a href={withBase('/about/')}>內容與勘誤</a></span></div></footer>
 <script>
-  const theme=document.querySelector<HTMLSelectElement>('#theme');
+  const theme=document.querySelector<HTMLButtonElement>('#theme');
   if(theme){
-    theme.value=document.documentElement.dataset.theme||'system';
-    theme.addEventListener('change',()=>{
-      if(theme.value==='system') delete document.documentElement.dataset.theme;
-      else document.documentElement.dataset.theme=theme.value;
-      try { localStorage.setItem('civic-record-theme',theme.value); } catch {}
+    const updateLabel=()=>{
+      const label=document.documentElement.dataset.theme==='dark'?'切換至淺色模式':'切換至深色模式';
+      theme.setAttribute('aria-label',label);
+      theme.title=label;
+    };
+    updateLabel();
+    theme.addEventListener('click',()=>{
+      const next=document.documentElement.dataset.theme==='dark'?'light':'dark';
+      document.documentElement.dataset.theme=next;
+      updateLabel();
+      try { localStorage.setItem('civic-record-theme',next); } catch {}
     });
   }
 </script>

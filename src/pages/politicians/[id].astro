@@ -26,7 +26,7 @@ const status=officeStatus(p.terms);
 <BaseLayout title={p.name}>
 <a class="small" href={withBase('/')}>← 政治人物</a>
 <div class="profile-head mt-4">
-  <div><Portrait name={p.name} portrait={p.portrait}/></div>
+  <div><Portrait name={p.name} portrait={p.portrait} primaryColor={p.primaryColor}/></div>
   <div class="profile-info"><div class="status" id="profile-status" data-terms={JSON.stringify(p.terms)} data-state={status}>{officeLabels[status]}</div><h1>{p.name}</h1><p class="muted">{p.terms.at(-1)?.position||'公職資料待補'}</p>{party&&<span class="party"><span class="party-dot" style={'background:'+party.color}></span>{party.name}</span>}
   <ProfileLinks links={p.links}/></div>
 </div>

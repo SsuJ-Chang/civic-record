@@ -5,7 +5,7 @@ export const site = {
   locale: 'zh-TW',
   timezone: 'Asia/Taipei',
   defaultRegion: { cityId: 'new-taipei', districtId: 'xinzhuang' },
-  correctionEmail: null as string | null,
+  correctionEmail: 'loch0728@gmail.com' as string | null,
   map: {
     defaultPointColor: '#22c55e',
     defaultPointStroke: '#14532d',

@@ -9,7 +9,7 @@ const {achievements,politicians,filters=false}=Astro.props;
 const categories=[...new Set(achievements.flatMap(x=>x.data.category?[x.data.category]:[]))];
 ---
 <div data-achievement-list>
-{filters&&<div class="filter-bar" data-filters>
+{filters&&<div class="filter-bar achievement-filters" data-filters>
   <label class="filter-field">關鍵字<input type="search" name="q" placeholder="搜尋政績標題或摘要"/></label>
   <label class="filter-field">里別<select name="village"><option value="">所有里別</option>{regionVillages.map(v=><option value={v.id}>{v.name}</option>)}</select></label>
   <label class="filter-field">分類<select name="category"><option value="">所有分類</option>{categories.map(c=><option value={c}>{c}</option>)}</select></label>

@@ -20,13 +20,12 @@ const positions=[...new Set(politicians.flatMap(p=>p.data.terms.map(t=>t.positio
       const party=parties.find(x=>x.id===p.partyId);
       const state=officeStatus(p.terms);
       return <a class="person-card" href={withBase('/politicians/'+p.id+'/')} data-person data-terms={JSON.stringify(p.terms.map(t=>({startDate:t.startDate,endDate:t.endDate,appointmentConfirmed:t.appointmentConfirmed,position:t.position})))}>
-        <Portrait name={p.name} portrait={p.portrait}/>
+        <Portrait name={p.name} portrait={p.portrait} primaryColor={p.primaryColor}/>
         <div class="person-info">
           <div class="status" data-office data-state={state}>{officeLabels[state]}</div>
           <h2 class="person-name">{p.name}</h2>
           <span class="small muted">{p.terms.at(-1)?.position||'公職資料待補'}</span>
           {party && <span class="party"><span class="party-dot" style={'background:'+party.color}></span>{party.name}</span>}
-          <span class="small" style="color:var(--accent)">查看人物紀錄 →</span>
         </div>
       </a>
     })}
