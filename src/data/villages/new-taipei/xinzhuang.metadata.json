@@ -1,0 +1,20 @@
+{
+  "source": "https://www.xinzhuang.ntpc.gov.tw/home.jsp?id=d1350b7a0bdca3ae",
+  "accessedDate": "2026-12-07",
+  "notes": "名稱與順序取自新莊區公所里長通訊錄；ID 為專案固定識別字，官方代碼依村里界圖補齊。",
+  "geometrySource": "https://data.gov.tw/dataset/7438",
+  "geometryProvider": "內政部國土測繪中心",
+  "geometryVersion": "2026-11-26 (VILLAGE_NLSC_1151126)",
+  "geometryLicense": "政府資料開放授權條款-第1版",
+  "geometryAccessedDate": "2026-12-08",
+  "geometryDetails": {
+    "dataset": "村里界圖(TWD97經緯度)",
+    "downloadUrl": "https://www.tgos.tw/tgos/VirtualDir/Product/a04697c8-64db-450a-a105-3eb471c45abd/%E6%9D%91%E9%87%8C%E7%95%8C_TWD97%E7%B6%93%E7%B7%AF%E5%BA%A6.zip",
+    "sha256": "7bc55401f57c4e942639b97bfcae4dbfa356de43437c71b30454f773d4ae98cb",
+    "sourceCrs": "TWD97[2020] 經緯度",
+    "processing": "依 COUNTYCODE=65000、TOWNCODE=65000050 擷取 84 里，保留所有原始經緯度座標，調整外環方向為 GeoJSON 規範；TWD97 與 WGS84 以近似等同供一般網頁地圖顯示（參考 EPSG:3830），非測量用途。",
+    "featureCount": 84,
+    "coordinateCount": 6415
+  },
+  "geometryImported": true
+}

@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AchievementList from '../../components/AchievementList.astro';
+import {getPublicContent} from '../../lib/content';
+import {regionVillages} from '../../lib/geography';
+import {withBase} from '../../lib/paths';
+export async function getStaticPaths(){return regionVillages.map(v=>({params:{id:v.id},props:{v}}));}
+const {v}=Astro.props;
+const {politicians,achievements}=await getPublicContent();
+---
+<BaseLayout title={v.name}><a href={withBase('/villages/')} class="small">← 所有里別</a><div class="page-head mt-4"><h1 class="village-heading">{v.name}</h1><p class="muted">關聯此行政里的政績紀錄。</p></div><AchievementList achievements={achievements.filter(a=>a.data.villages.includes(v.id))} politicians={politicians}/></BaseLayout>
+

@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PersonList from '../components/PersonList.astro';
+import {getPublicContent} from '../lib/content';
+import {region} from '../lib/geography';
+const {politicians}=await getPublicContent();
+---
+<BaseLayout title="政治人物">
+  <div class="page-head"><span class="eyebrow">新北市 / {region?.name}</span><h1>政治人物</h1><p class="muted">查閱新莊政治人物的學經歷、公職任期與地方政績。</p></div>
+  <PersonList politicians={politicians}/>
+  <p class="note">目前為初期收錄範圍，非所有政治人物之完整名單；紀錄筆數不代表個人績效。</p>
+</BaseLayout>
+

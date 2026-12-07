@@ -1,0 +1,36 @@
+{
+  "name": "civic-record",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.9.0",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "dev": "astro dev",
+    "check": "astro check && tsx scripts/validate.ts",
+    "test": "vitest run",
+    "build": "pnpm validate && astro build",
+    "smoke": "node --experimental-strip-types --test tests/smoke.mjs",
+    "preview": "astro preview",
+    "validate": "tsx scripts/validate.ts",
+    "import:villages": "tsx scripts/import-villages.ts"
+  },
+  "dependencies": {
+    "astro": "^5.16.0",
+    "@tailwindcss/vite": "^4.1.0",
+    "tailwindcss": "^4.1.0",
+    "leaflet": "^1.9.4",
+    "fuse.js": "^7.1.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@types/leaflet": "^1.9.18",
+    "@types/node": "^22.0.0",
+    "gray-matter": "^4.0.3",
+    "tsx": "^4.19.0",
+    "typescript": "~5.9.0",
+    "vitest": "^3.2.0"
+  }
+}
+

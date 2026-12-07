@@ -1,0 +1,506 @@
+[
+  {
+    "id": "xinzhuang-v001",
+    "name": "中平里",
+    "officialCode": "65000050075",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v002",
+    "name": "文明里",
+    "officialCode": "65000050022",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v003",
+    "name": "民安里",
+    "officialCode": "65000050032",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v004",
+    "name": "全安里",
+    "officialCode": "65000050004",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v005",
+    "name": "萬安里",
+    "officialCode": "65000050066",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v006",
+    "name": "恆安里",
+    "officialCode": "65000050008",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v007",
+    "name": "龍安里",
+    "officialCode": "65000050067",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v008",
+    "name": "中全里",
+    "officialCode": "65000050058",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v009",
+    "name": "文聖里",
+    "officialCode": "65000050065",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v010",
+    "name": "民全里",
+    "officialCode": "65000050081",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v011",
+    "name": "全泰里",
+    "officialCode": "65000050060",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v012",
+    "name": "建安里",
+    "officialCode": "65000050070",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v013",
+    "name": "興漢里",
+    "officialCode": "65000050013",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v014",
+    "name": "龍福里",
+    "officialCode": "65000050079",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v015",
+    "name": "中宏里",
+    "officialCode": "65000050057",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v016",
+    "name": "文德里",
+    "officialCode": "65000050019",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v017",
+    "name": "民有里",
+    "officialCode": "65000050082",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v018",
+    "name": "昌平里",
+    "officialCode": "65000050064",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v019",
+    "name": "建福里",
+    "officialCode": "65000050056",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v020",
+    "name": "海山里",
+    "officialCode": "65000050001",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v021",
+    "name": "龍鳳里",
+    "officialCode": "65000050050",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v022",
+    "name": "中和里",
+    "officialCode": "65000050014",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v023",
+    "name": "文衡里",
+    "officialCode": "65000050010",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v024",
+    "name": "民本里",
+    "officialCode": "65000050035",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v025",
+    "name": "昌明里",
+    "officialCode": "65000050063",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v026",
+    "name": "四維里",
+    "officialCode": "65000050055",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v027",
+    "name": "忠孝里",
+    "officialCode": "65000050007",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v028",
+    "name": "丹鳳里",
+    "officialCode": "65000050043",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v029",
+    "name": "中信里",
+    "officialCode": "65000050054",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v030",
+    "name": "立人里",
+    "officialCode": "65000050026",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v031",
+    "name": "自立里",
+    "officialCode": "65000050045",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v032",
+    "name": "昌隆里",
+    "officialCode": "65000050074",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v033",
+    "name": "八德里",
+    "officialCode": "65000050012",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v034",
+    "name": "仁愛里",
+    "officialCode": "65000050028",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v035",
+    "name": "合鳳里",
+    "officialCode": "65000050046",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v036",
+    "name": "中美里",
+    "officialCode": "65000050011",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v037",
+    "name": "立功里",
+    "officialCode": "65000050034",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v038",
+    "name": "自信里",
+    "officialCode": "65000050049",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v039",
+    "name": "昌信里",
+    "officialCode": "65000050073",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v040",
+    "name": "成德里",
+    "officialCode": "65000050071",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v041",
+    "name": "仁義里",
+    "officialCode": "65000050061",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v042",
+    "name": "雙鳳里",
+    "officialCode": "65000050048",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v043",
+    "name": "中原里",
+    "officialCode": "65000050053",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v044",
+    "name": "立廷里",
+    "officialCode": "65000050076",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v045",
+    "name": "自強里",
+    "officialCode": "65000050042",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v046",
+    "name": "光正里",
+    "officialCode": "65000050083",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v047",
+    "name": "後德里",
+    "officialCode": "65000050069",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v048",
+    "name": "信義里",
+    "officialCode": "65000050030",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v049",
+    "name": "祥鳳里",
+    "officialCode": "65000050080",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v050",
+    "name": "中泰里",
+    "officialCode": "65000050017",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v051",
+    "name": "立志里",
+    "officialCode": "65000050037",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v052",
+    "name": "思源里",
+    "officialCode": "65000050025",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v053",
+    "name": "光和里",
+    "officialCode": "65000050084",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v054",
+    "name": "後港里",
+    "officialCode": "65000050009",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v055",
+    "name": "和平里",
+    "officialCode": "65000050033",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v056",
+    "name": "裕民里",
+    "officialCode": "65000050021",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v057",
+    "name": "中港里",
+    "officialCode": "65000050023",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v058",
+    "name": "立言里",
+    "officialCode": "65000050031",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v059",
+    "name": "思賢里",
+    "officialCode": "65000050039",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v060",
+    "name": "光明里",
+    "officialCode": "65000050044",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v061",
+    "name": "南港里",
+    "officialCode": "65000050027",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v062",
+    "name": "頭前里",
+    "officialCode": "65000050002",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v063",
+    "name": "富民里",
+    "officialCode": "65000050078",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v064",
+    "name": "中華里",
+    "officialCode": "65000050051",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v065",
+    "name": "立泰里",
+    "officialCode": "65000050059",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v066",
+    "name": "福基里",
+    "officialCode": "65000050005",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v067",
+    "name": "光榮里",
+    "officialCode": "65000050041",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v068",
+    "name": "西盛里",
+    "officialCode": "65000050015",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v069",
+    "name": "化成里",
+    "officialCode": "65000050036",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v070",
+    "name": "富國里",
+    "officialCode": "65000050024",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v071",
+    "name": "中隆里",
+    "officialCode": "65000050052",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v072",
+    "name": "立基里",
+    "officialCode": "65000050062",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v073",
+    "name": "福興里",
+    "officialCode": "65000050072",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v074",
+    "name": "光華里",
+    "officialCode": "65000050038",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v075",
+    "name": "瓊林里",
+    "officialCode": "65000050018",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v076",
+    "name": "榮和里",
+    "officialCode": "65000050016",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v077",
+    "name": "泰豐里",
+    "officialCode": "65000050077",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v078",
+    "name": "中誠里",
+    "officialCode": "65000050020",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v079",
+    "name": "立德里",
+    "officialCode": "65000050029",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v080",
+    "name": "福營里",
+    "officialCode": "65000050068",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v081",
+    "name": "營盤里",
+    "officialCode": "65000050040",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v082",
+    "name": "國泰里",
+    "officialCode": "65000050003",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v083",
+    "name": "幸福里",
+    "officialCode": "65000050047",
+    "districtId": "xinzhuang"
+  },
+  {
+    "id": "xinzhuang-v084",
+    "name": "豐年里",
+    "officialCode": "65000050006",
+    "districtId": "xinzhuang"
+  }
+]

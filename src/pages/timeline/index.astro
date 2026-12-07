@@ -1,0 +1,8 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Timeline from '../../components/Timeline.astro';
+import {getPublicContent} from '../../lib/content';
+const {achievements}=await getPublicContent();
+---
+<BaseLayout title="時間軸"><div class="page-head"><h1>時間軸</h1><p class="muted">按事件日期瀏覽各項政績的進度，而非網站更新日期。</p></div><Timeline achievements={achievements}/></BaseLayout>
+

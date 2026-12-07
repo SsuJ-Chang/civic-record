@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Sources from '../../components/Sources.astro';
+import MapView from '../../components/MapView.astro';
+import AchievementStatus from '../../components/AchievementStatus.astro';
+import {render,type CollectionEntry} from 'astro:content';
+import {getPublicContent} from '../../lib/content';
+import {withBase} from '../../lib/paths';
+import {roleLabels,scopeLabels} from '../../lib/labels';
+import {districts,regionVillages} from '../../lib/geography';
+export async function getStaticPaths(){
+  const {achievements,politicians}=await getPublicContent();
+  return achievements.map(entry=>({params:{id:entry.data.id},props:{entry,politicians}}));
+}
+interface Props {entry:CollectionEntry<'achievements'>;politicians:CollectionEntry<'politicians'>[]}
+const {entry,politicians}=Astro.props;
+const a=entry.data;
+const {Content}=await render(entry);
+---
+<BaseLayout title={a.title}>
+  <a class="small" href={withBase('/achievements/')}>← 政績紀錄</a>
+  <div class="page-head mt-4"><div class="record-meta"><AchievementStatus status={a.status}/>{a.villages.map(id=><a class="village-tag" href={withBase('/villages/'+id+'/')}>{regionVillages.find(v=>v.id===id)?.name||id}</a>)}{!a.villages.length&&a.districtIds.map(id=><span class="village-tag">{districts.find(d=>d.id===id)?.name||id}</span>)}</div><h1>{a.title}</h1><p class="muted">{a.category||'未分類'} · {scopeLabels[a.scope]}</p></div>
+  {a.images.length>0&&<div class="grid gap-3 sm:grid-cols-2">{a.images.map(i=><figure class="panel"><img src={withBase(i.path)} alt={i.alt} loading="lazy"/><figcaption class="small muted">{i.kind==='before'?'改善前':i.kind==='after'?'改善後':i.alt} · {i.credit} · {i.license}</figcaption></figure>)}</div>}
+  <article class="panel prose"><Content/></article>
+  <section class="section"><h2>參與人物與角色</h2><div class="panel"><ul class="clean-list">{a.politicians.map(p=><li><a class="person-tag" href={withBase('/politicians/'+p.id+'/')}>{politicians.find(x=>x.data.id===p.id)?.data.name||p.id}</a>{p.roles.length>0&&' · '+p.roles.map(r=>roleLabels[r]).join('、')}</li>)}</ul></div></section>
+  {a.executors.length>0&&<section class="section"><h2>實際執行單位</h2><div class="panel"><ul class="clean-list">{a.executors.map(e=><li>{e.name}{e.role&&' · '+e.role}{e.sources.length>0&&<Sources sources={e.sources} showType={false}/>}</li>)}</ul></div></section>}
+  {a.villages.length>0&&<section class="section"><h2>關聯里別</h2><div class="flex flex-wrap gap-3">{a.villages.map(id=><a class="village-tag" href={withBase('/villages/'+id+'/')}>{regionVillages.find(v=>v.id===id)?.name||id}</a>)}</div></section>}
+  {a.location&&<section class="section"><h2>位置</h2><MapView points={[{title:a.title,coordinates:a.location.coordinates,people:a.politicians.map(p=>p.id)}]} politicians={[]} personColors={politicians.map(p=>p.data)} showBoundaries={false}/></section>}
+  {a.milestones.length>0&&<section class="section"><h2>事件進度</h2><div class="timeline">{[...a.milestones].sort((x,y)=>(y.date||'').localeCompare(x.date||'')).map(m=><div class="timeline-item"><div class="record-meta"><span class="small muted">{m.date||'日期未確認'}</span><AchievementStatus status={m.status}/></div><h3>{m.title}</h3>{m.sources.length>0&&<Sources sources={m.sources} showType={false}/>}</div>)}</div></section>}
+  <section class="section"><h2>資訊來源</h2><div class="panel"><Sources sources={a.sources} showType={false}/></div></section>
+  {a.updatedAt&&<p class="note">網頁紀錄更新日期：{a.updatedAt}</p>}
+</BaseLayout>
+

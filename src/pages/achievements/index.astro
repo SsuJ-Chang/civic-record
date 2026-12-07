@@ -1,0 +1,8 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AchievementList from '../../components/AchievementList.astro';
+import {getPublicContent} from '../../lib/content';
+const {politicians,achievements}=await getPublicContent();
+---
+<BaseLayout title="政績紀錄"><div class="page-head"><h1>政績紀錄</h1><p class="muted">依人物、里別、日期、分類與狀態查詢地方事件。</p></div><AchievementList achievements={achievements} politicians={politicians} filters/></BaseLayout>
+

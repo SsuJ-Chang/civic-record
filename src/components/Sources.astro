@@ -1,0 +1,9 @@
+---
+import type {Politician} from '../lib/schema';
+interface Props {sources:Politician['sources'];showType?:boolean}
+const {sources,showType=true}=Astro.props;
+---
+{sources.length ? <ul class="clean-list">
+{sources.map(s=><li>{showType&&<span class="small muted">{s.type} · </span>}{s.url?<a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a>:s.title}</li>)}
+</ul> : <p class="muted small">尚未提供資訊來源。</p>}
+

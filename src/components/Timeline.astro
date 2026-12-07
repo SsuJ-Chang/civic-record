@@ -1,0 +1,10 @@
+---
+import type {CollectionEntry} from 'astro:content';
+import AchievementStatus from './AchievementStatus.astro';
+import {withBase} from '../lib/paths';
+interface Props {achievements:CollectionEntry<'achievements'>[]}
+const {achievements}=Astro.props;
+const events=achievements.flatMap(a=>a.data.milestones.map(m=>({...m,record:a.data}))).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+---
+{events.length ? <div class="timeline">{events.map(e=><article class="timeline-item"><div class="record-meta"><time class="small muted">{e.date||'日期未確認'}</time><AchievementStatus status={e.status}/></div><h3>{e.title}</h3><p class="small"><a href={withBase('/achievements/'+e.record.id+'/')}>{e.record.title}</a></p></article>)}</div>:<p class="empty">目前尚無已收錄的事件時間紀錄。</p>}
+

@@ -1,0 +1,57 @@
+---
+import '../styles/global.css';
+import {site,navigation} from '../config/site';
+import {withBase} from '../lib/paths';
+interface Props {title:string;description?:string}
+const {title,description='新莊政治人物、公職任期及地方政績紀錄。'}=Astro.props;
+const current=Astro.url.pathname;
+const canonical=Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefined;
+---
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content={description}/>
+  <meta property="og:title" content={title+'｜'+site.subtitle}/>
+  <meta property="og:description" content={description}/>
+  {canonical && <link rel="canonical" href={canonical}/>}
+  <title>{title} | {site.subtitle}</title>
+  <script is:inline>
+    try { var preference=localStorage.getItem('civic-record-theme'); if(preference==='light'||preference==='dark') document.documentElement.dataset.theme=preference; } catch {}
+  </script>
+</head>
+<body>
+<header>
+  <div class="container header-inner">
+    <a class="brand" href={withBase('/')}>
+      {site.logo && <img class="brand-mark" src={withBase(site.logo)} alt="" width="36" height="36"/>}
+      <span><span class="brand-name">{site.subtitle}</span><br/><span class="brand-en">{site.name}</span></span>
+    </a>
+    <div class="header-controls">
+      <a class="small" href={withBase('/search/')} aria-label="站內搜尋">搜尋</a>
+      <select id="theme" aria-label="顯示主題">
+        <option value="system">系統主題</option><option value="light">淺色</option><option value="dark">深色</option>
+      </select>
+    </div>
+  </div>
+  <nav class="container" aria-label="主要導覽">
+    {navigation.map(n=><a href={withBase(n.path)} aria-current={(n.path==='/'?current===withBase('/')||current.startsWith(withBase('/politicians/')):current.startsWith(withBase(n.path)))?'page':undefined}>{n.label}</a>)}
+  </nav>
+</header>
+<main class="container main" id="main"><slot/></main>
+<footer><div class="container footer-inner"><span>{site.name} · {site.subtitle}</span><span>個人維護 · 非完整收錄 · <a href={withBase('/about/')}>內容與勘誤</a></span></div></footer>
+<script>
+  const theme=document.querySelector<HTMLSelectElement>('#theme');
+  if(theme){
+    theme.value=document.documentElement.dataset.theme||'system';
+    theme.addEventListener('change',()=>{
+      if(theme.value==='system') delete document.documentElement.dataset.theme;
+      else document.documentElement.dataset.theme=theme.value;
+      try { localStorage.setItem('civic-record-theme',theme.value); } catch {}
+    });
+  }
+</script>
+</body>
+</html>
+

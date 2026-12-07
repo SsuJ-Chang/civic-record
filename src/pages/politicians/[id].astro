@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Portrait from '../../components/Portrait.astro';
+import ProfileLinks from '../../components/ProfileLinks.astro';
+import Sources from '../../components/Sources.astro';
+import AchievementList from '../../components/AchievementList.astro';
+import Timeline from '../../components/Timeline.astro';
+import MapView from '../../components/MapView.astro';
+import {render,type CollectionEntry} from 'astro:content';
+import {getPublicContent} from '../../lib/content';
+import {parties} from '../../lib/geography';
+import {officeStatus} from '../../lib/terms';
+import {officeLabels} from '../../lib/labels';
+import {withBase,googleMapsSearchUrl} from '../../lib/paths';
+export async function getStaticPaths(){
+  const {politicians,achievements}=await getPublicContent();
+  return politicians.map(entry=>({params:{id:entry.data.id},props:{entry,politicians,achievements:achievements.filter(a=>a.data.politicians.some(p=>p.id===entry.data.id))}}));
+}
+interface Props {entry:CollectionEntry<'politicians'>;politicians:CollectionEntry<'politicians'>[];achievements:CollectionEntry<'achievements'>[]}
+const {entry,politicians,achievements}=Astro.props;
+const p=entry.data;
+const {Content}=await render(entry);
+const party=parties.find(x=>x.id===p.partyId);
+const status=officeStatus(p.terms);
+---
+<BaseLayout title={p.name}>
+<a class="small" href={withBase('/')}>← 政治人物</a>
+<div class="profile-head mt-4">
+  <div><Portrait name={p.name} portrait={p.portrait}/></div>
+  <div class="profile-info"><div class="status" id="profile-status" data-terms={JSON.stringify(p.terms)} data-state={status}>{officeLabels[status]}</div><h1>{p.name}</h1><p class="muted">{p.terms.at(-1)?.position||'公職資料待補'}</p>{party&&<span class="party"><span class="party-dot" style={'background:'+party.color}></span>{party.name}</span>}
+  <ProfileLinks links={p.links}/></div>
+</div>
+<nav class="tabs" aria-label="人物資料分頁">{[['overview','個人簡介'],['records','政績'],['map','地圖'],['timeline','時間軸']].map(([id,label])=><a href={'#'+id} data-tab={id}>{label}</a>)}</nav>
+<div id="overview" data-panel>
+  <article class="prose panel"><Content/></article>
+  <div class="profile-grid mt-4">
+  {p.education.length>0&&<section class="panel"><h2>學歷</h2><ul class="clean-list">{p.education.map(e=><li>{e.school} {e.department} {e.degree} {e.graduationYear}</li>)}</ul></section>}
+  {p.experience.length>0&&<section class="panel"><h2>經歷</h2><ul class="clean-list">{p.experience.map(e=><li>{e.organization} {e.title} {(e.startDate||e.endDate)&&<div class="small muted">{e.startDate||'未確認'} – {e.endDate||'未確認'}</div>}</li>)}</ul></section>}
+  </div>
+  {p.terms.length>0&&<section class="section"><h2>公職任期</h2><div class="timeline">{[...p.terms].reverse().map(t=><div class="timeline-item"><span class="small muted">{t.startDate||'開始日期未確認'} – {t.endDate||'結束日期未確認'}</span><h3>{t.position}</h3><p class="small muted">{t.organization} · {t.constituency}</p>{t.sources.length>0&&<Sources sources={t.sources}/>}</div>)}</div></section>}
+  {p.serviceOffices.length>0&&<section class="section"><h2>服務處</h2><div class="list-stack">
+    {p.serviceOffices.map(o=><div class="panel">
+      <h3>{o.name}</h3>
+      {o.address&&<p><a class="service-office-address" href={googleMapsSearchUrl(o.address)} target="_blank" rel="noopener noreferrer" aria-label={`在 Google Maps 查詢：${o.address}`} title="在 Google Maps 查看地址">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <span>{o.address}</span>
+      </a></p>}
+      {o.phone&&<p><a href={'tel:'+o.phone}>{o.phone}</a></p>}
+      {o.openingHours&&<p>{o.openingHours}</p>}
+    </div>)}
+  </div>{p.serviceOffices.some(o=>o.location)&&<div class="mt-3"><MapView points={p.serviceOffices.flatMap(o=>o.location?[{title:o.name,coordinates:o.location.coordinates,people:[p.id]}]:[])} politicians={[]} personColors={[p]} focusPersonId={p.id} showBoundaries={false}/></div>}</section>}
+  <section class="section"><h2>資訊來源</h2><div class="panel"><Sources sources={p.sources}/></div></section>
+</div>
+<section id="records" data-panel class="section"><h2>政績紀錄</h2><AchievementList achievements={achievements} politicians={politicians}/></section>
+<section id="map" data-panel class="section"><h2>政績地圖</h2><MapView points={achievements.flatMap(a=>a.data.location?[{title:a.data.title,href:withBase('/achievements/'+a.data.id+'/'),coordinates:a.data.location.coordinates,people:a.data.politicians.map(p=>p.id)}]:[])} politicians={[]} personColors={politicians.map(person=>person.data)} focusPersonId={p.id}/></section>
+<section id="timeline" data-panel class="section"><h2>事件時間軸</h2><Timeline achievements={achievements}/></section>
+<script>
+import {officeStatus} from '../../lib/terms';
+import {officeLabels} from '../../lib/labels';
+const badge=document.querySelector<HTMLElement>('#profile-status')!;
+const state=officeStatus(JSON.parse(badge.dataset.terms||'[]'));badge.dataset.state=state;badge.textContent=officeLabels[state];
+const tabs=[...document.querySelectorAll<HTMLAnchorElement>('[data-tab]')];
+const panels=[...document.querySelectorAll<HTMLElement>('[data-panel]')];
+function showTab(){
+  const selected=panels.some(p=>'#'+p.id===location.hash)?location.hash.slice(1):'overview';
+  for(const p of panels)p.hidden=p.id!==selected;
+  for(const t of tabs)t.setAttribute('aria-current',String(t.dataset.tab===selected));
+  window.dispatchEvent(new Event('civic:tab-change'));
+}
+window.addEventListener('hashchange',showTab);showTab();
+</script>
+</BaseLayout>
+<style>
+  .service-office-address{display:inline-flex;align-items:baseline;gap:.3em;color:var(--accent);text-decoration:underline;text-underline-offset:.18em;overflow-wrap:anywhere}
+  .service-office-address svg{width:1em;height:1em;flex-shrink:0;position:relative;top:.14em}
+</style>
+

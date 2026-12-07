@@ -1,0 +1,97 @@
+---
+import {site} from '../config/site';
+import {withBase} from '../lib/paths';
+import {existsSync} from 'node:fs';
+import {regionVillageMetadata} from '../lib/geography';
+import type {PersonMapColor} from '../lib/map-colors';
+interface Props {points:{recordId?:string;title:string;href?:string;coordinates:[number,number];people:string[]}[];politicians:{id:string;name:string}[];personColors:PersonMapColor[];focusPersonId?:string;showBoundaries?:boolean;syncRecordFilters?:boolean}
+const {points,politicians,personColors,focusPersonId,showBoundaries=true,syncRecordFilters=false}=Astro.props;
+const colorEntries=personColors.map(({id,primaryColor})=>[id,primaryColor??null]);
+const path='geo/'+site.defaultRegion.cityId+'/'+site.defaultRegion.districtId+'.geojson';
+const boundaryUrl=showBoundaries&&existsSync('public/'+path)?withBase(path):null;
+---
+<div data-map data-sync={syncRecordFilters?'true':'false'} data-points={JSON.stringify(points)} data-person-colors={JSON.stringify(colorEntries)} data-focus-person={focusPersonId} data-boundary={boundaryUrl} data-boundary-source={regionVillageMetadata.geometrySource} data-boundary-provider={regionVillageMetadata.geometryProvider} data-village-path={withBase('/villages/')} data-tile={site.map.tileUrl} data-tile-max-zoom={site.map.tileMaxZoom} data-attribution={site.map.attribution}>
+  {(boundaryUrl||points.length>0)&&<div class="map-controls">
+    {boundaryUrl&&<label><input type="checkbox" data-toggle="boundary" checked/>里界</label>}
+    {points.length>0&&<label><input type="checkbox" data-toggle="points" checked/>點位</label>}
+    {site.map.tileUrl&&<label><input type="checkbox" data-toggle="tiles" checked/>街道底圖</label>}
+    {politicians.map(p=><label class="small"><input type="checkbox" data-person-map value={p.id}/>{p.name}</label>)}
+  </div>}
+  {boundaryUrl||points.length?<div class="map-canvas" data-canvas aria-label="地圖"></div>:<div class="empty">尚未匯入授權里界或收錄有效座標，因此暫無地圖可呈現。</div>}
+  <p class="small muted mt-2" data-boundary-message hidden={Boolean(boundaryUrl)||!showBoundaries}>{!boundaryUrl&&showBoundaries?'里界圖資尚待匯入。':''}</p>
+  {!site.map.tileUrl&&<p class="small muted mt-2">街道底圖供應商尚待確認。</p>}
+  <p class="small muted mt-2" data-tile-message role="status" hidden>街道底圖暫時無法完整載入，仍可使用政績點位、里界或列表查詢。</p>
+  {points.length>0&&<details class="panel mt-3"><summary>地圖點位列表</summary><ul class="clean-list">{points.map(p=><li data-point-list={p.recordId}>{p.href?<a href={p.href}>{p.title}</a>:p.title}</li>)}</ul></details>}
+</div>
+<script>
+import L from 'leaflet';
+import 'leaflet/dist/leaflet.css';
+import {resolvePointColors,pointColorStroke,segmentedPointBackground} from '../lib/map-colors';
+for(const root of document.querySelectorAll<HTMLElement>('[data-map]')){
+ const canvas=root.querySelector<HTMLElement>('[data-canvas]');if(!canvas)continue;
+ const points=JSON.parse(root.dataset.points||'[]') as {recordId?:string;title:string;href?:string;coordinates:[number,number];people:string[]}[];
+ const colors=new Map<string,string|null>(JSON.parse(root.dataset.personColors||'[]'));
+ const listRoot=root.dataset.sync==='true'?root.closest('[data-achievement-list]'):null;
+ const maxZoom=Number(root.dataset.tileMaxZoom)||19;
+ const map=L.map(canvas,{maxZoom});const pins=L.featureGroup().addTo(map);
+ const boundaryPane=map.createPane('village-boundaries');boundaryPane.style.zIndex='390';
+ const sourceLink=document.createElement('a');sourceLink.href=root.dataset.boundarySource||'#';sourceLink.target='_blank';sourceLink.rel='noopener noreferrer';sourceLink.textContent=root.dataset.boundaryProvider||'官方里界圖資';
+ const boundaries=L.geoJSON(undefined,{
+  pane:'village-boundaries',
+  style:{color:'#6d28d9',weight:2,opacity:.85,fillColor:'#8b5cf6',fillOpacity:.10},
+  attribution:root.dataset.boundary?'里界：'+sourceLink.outerHTML:'',
+  onEachFeature(feature,layer){
+   const {id,name}=feature.properties;
+   const label=document.createElement('span');label.textContent=name;
+   const link=document.createElement('a');link.textContent=name+'政績紀錄';link.href=(root.dataset.villagePath||'')+encodeURIComponent(id)+'/';
+   layer.bindTooltip(label,{sticky:true});
+   layer.bindPopup(link);
+  },
+ }).addTo(map);
+ let tile:L.TileLayer|undefined;
+ const tileMessage=root.querySelector<HTMLElement>('[data-tile-message]')!;
+ if(root.dataset.tile){
+   let tileFailed=false;
+   tile=L.tileLayer(root.dataset.tile,{attribution:root.dataset.attribution||'',maxNativeZoom:maxZoom,maxZoom});
+   tile.on('loading',()=>{tileFailed=false});
+   tile.on('tileerror',()=>{tileFailed=true;tileMessage.hidden=false});
+   tile.on('load',()=>{if(!tileFailed)tileMessage.hidden=true});
+   tile.on('remove',()=>{tileMessage.hidden=true});
+   tile.addTo(map);
+ }
+ function fit(){const bounds=L.featureGroup([pins,boundaries].filter(layer=>map.hasLayer(layer))).getBounds();if(bounds.isValid()&&canvas?.offsetWidth)map.fitBounds(bounds,{padding:[20,20],maxZoom:16});}
+ function refresh(){
+  pins.clearLayers();
+  const selected=[...root.querySelectorAll<HTMLInputElement>('[data-person-map]:checked')].map(e=>e.value);
+  const selectedForColor=selected.length?selected:[...(listRoot?.querySelectorAll<HTMLInputElement>('[data-filters] input[name="person"]:checked')??[])].map(e=>e.value);
+  const recordIds=listRoot?new Set([...listRoot.querySelectorAll<HTMLElement>('[data-record]:not([hidden])')].map(e=>e.dataset.record)):null;
+  for(const item of root.querySelectorAll<HTMLElement>('[data-point-list]'))item.hidden=Boolean(recordIds&&!recordIds.has(item.dataset.pointList));
+  for(const p of points){if((selected.length&&!p.people.some(id=>selected.includes(id)))||(recordIds&&p.recordId&&!recordIds.has(p.recordId)))continue;
+   const label=document.createElement(p.href?'a':'span');label.textContent=p.title;if(label instanceof HTMLAnchorElement&&p.href)label.href=p.href;
+   const pointColors=resolvePointColors(p.people,colors,selectedForColor,root.dataset.focusPerson);
+   const coordinate:L.LatLngTuple=[p.coordinates[1],p.coordinates[0]];
+   if(pointColors.length===1){
+    const fillColor=pointColors[0]!;
+    L.circleMarker(coordinate,{radius:9,color:pointColorStroke(fillColor),weight:2.5,fillColor,fillOpacity:1}).bindPopup(label).addTo(pins);
+   }else{
+    const marker=document.createElement('span');
+    marker.style.cssText='display:block;width:23px;height:23px;box-sizing:border-box;border-radius:50%;border:2.5px solid #334155;background:'+segmentedPointBackground(pointColors);
+    L.marker(coordinate,{title:p.title,alt:p.title,icon:L.divIcon({html:marker,className:'',iconSize:[23,23],iconAnchor:[11.5,11.5],popupAnchor:[0,-10]})}).bindPopup(label).addTo(pins);
+   }
+  }
+  fit();
+ }
+ refresh();
+ listRoot?.addEventListener('civic:records-filtered',refresh);
+ if(root.dataset.boundary) fetch(root.dataset.boundary).then(r=>{if(!r.ok)throw new Error();return r.json();}).then(geo=>{boundaries.addData(geo);refresh();}).catch(()=>{const message=root.querySelector<HTMLElement>('[data-boundary-message]')!;message.textContent='里界載入失敗，請使用點位或列表查詢。';message.hidden=false;if(!points.length)canvas.hidden=true;});
+ // Background-only views are deferred until real geography or points exist.
+ root.addEventListener('change',event=>{
+   const input=event.target;if(!(input instanceof HTMLInputElement))return;
+   if(input.hasAttribute('data-person-map'))refresh();
+   const layer=input.dataset.toggle==='boundary'?boundaries:input.dataset.toggle==='points'?pins:input.dataset.toggle==='tiles'?tile:undefined;
+   if(layer){if(input.checked)layer.addTo(map);else map.removeLayer(layer);}
+ });
+ window.addEventListener('civic:tab-change',()=>{if(canvas.offsetWidth){map.invalidateSize();const bounds=L.featureGroup([pins,boundaries]).getBounds();if(bounds.isValid())fit();}});
+}
+</script>
+

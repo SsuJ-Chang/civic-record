@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {site} from '../../config/site';
+import {regionVillageMetadata} from '../../lib/geography';
+---
+<BaseLayout title="關於網站">
+<div class="page-head"><span class="eyebrow">關於 {site.name}</span><h1>{site.subtitle}</h1><p class="muted">地方政治資訊的持續紀錄</p></div>
+<article class="panel prose">
+<h2>收錄範圍</h2><p>本網站為個人維護之新莊區政績與政治人物紀錄，目前收錄四位新莊市議員當選人及兩位立法委員，並非新莊所有政治人物或公共建設的完整名單。未收錄不代表沒有政績；紀錄筆數也不代表績效排名。</p>
+<h2>紀錄原則</h2><p>同一事件即使有多位人物參與，也只建立一筆紀錄。區分參與角色、實際執行者與事件進度。人物自行發布的資訊會標示來源性質；缺少來源時明確註記。</p>
+<h2>資料與勘誤</h2><p>網站只記錄公開服務處資料，不推測未知資訊。</p>{site.correctionEmail?<p>如發現錯誤，可寄信至 <a href={'mailto:'+site.correctionEmail}>{site.correctionEmail}</a>。</p>:<p>勘誤 Email 尚待提供。</p>}
+<h2>圖資與授權</h2><p>街道底圖使用內政部國土測繪中心的<a href="https://maps.nlsc.gov.tw/" target="_blank" rel="noopener noreferrer">臺灣通用電子地圖</a>，以 WMTS 即時介接，依<a href={site.map.termsUrl} target="_blank" rel="noopener noreferrer">圖資服務使用條款</a>標示來源，不大量下載或重新散布圖磚。</p><p>里別名單參考 <a href={regionVillageMetadata.source} target="_blank" rel="noopener noreferrer">新莊區公所里長通訊錄</a>。候選人個人資料依選舉公報所載，並非本網站獨立認證。</p><p>里界由{regionVillageMetadata.geometryProvider}提供，採用<a href={regionVillageMetadata.geometrySource} target="_blank" rel="noopener noreferrer">村里界圖</a>（{regionVillageMetadata.geometryVersion}），依<a href="https://data.gov.tw/licenses" target="_blank" rel="noopener noreferrer">{regionVillageMetadata.geometryLicense}</a>擷取本區界線並轉為 GeoJSON，供網頁地圖瀏覽。</p>
+</article>
+</BaseLayout>
+

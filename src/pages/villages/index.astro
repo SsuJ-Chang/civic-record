@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {regionVillages,region} from '../../lib/geography';
+import {withBase} from '../../lib/paths';
+import {getPublicContent} from '../../lib/content';
+const {achievements}=await getPublicContent();
+---
+<BaseLayout title="里別瀏覽"><div class="page-head"><h1>里別瀏覽</h1><p class="muted">依{region?.name}行政里查閱地方政績。</p></div>
+<label class="filter-field mb-4">搜尋里名<input id="village-search" type="search" placeholder="輸入里名"/></label>
+<div class="village-grid">{regionVillages.map(v=>{const count=achievements.filter(a=>a.data.villages.includes(v.id)).length;return <a class="village-link" href={withBase('/villages/'+v.id+'/')} data-village={v.name} data-has-records={String(count>0)}><span class="village-name">{v.name}</span><span class="village-count">{count} 筆</span></a>})}</div>
+<p class="empty" id="villages-empty" hidden={regionVillages.length>0}>目前尚無符合條件的里別資料。</p>
+<script>
+ const field=document.querySelector<HTMLInputElement>('#village-search')!;
+ const items=[...document.querySelectorAll<HTMLElement>('[data-village]')];
+ field.addEventListener('input',()=>{for(const i of items)i.hidden=!i.dataset.village?.includes(field.value.trim());document.querySelector<HTMLElement>('#villages-empty')!.hidden=items.some(i=>!i.hidden);});
+</script>
+</BaseLayout>
+

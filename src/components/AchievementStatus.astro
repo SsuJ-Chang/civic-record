@@ -1,0 +1,7 @@
+---
+import {statusLabels} from '../lib/labels';
+import type {Achievement} from '../lib/schema';
+interface Props {status:Achievement['status']}
+const {status}=Astro.props;
+---
+<span class="status" data-achievement-status={status}>{statusLabels[status]}</span>

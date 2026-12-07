@@ -1,0 +1,58 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Portrait from './Portrait.astro';
+import {parties} from '../lib/geography';
+import {officeLabels} from '../lib/labels';
+import {officeStatus} from '../lib/terms';
+import {withBase} from '../lib/paths';
+interface Props { politicians:CollectionEntry<'politicians'>[] }
+const {politicians}=Astro.props;
+const positions=[...new Set(politicians.flatMap(p=>p.data.terms.map(t=>t.position)))];
+---
+<section id="person-list">
+  <div class="filter-bar">
+    <label class="filter-field">職務<select id="position"><option value="">所有職務</option>{positions.map(p=><option value={p}>{p}</option>)}</select></label>
+    <label class="filter-field">公職狀態<select id="office-status"><option value="">所有狀態</option>{Object.entries(officeLabels).map(([id,label])=><option value={id}>{label}</option>)}</select></label>
+  </div>
+  <p class="small muted mb-3" id="person-count" aria-live="polite">共 {politicians.length} 位人物 · 依姓名筆畫排序</p>
+  <div class="person-grid">
+    {politicians.map(({data:p})=>{
+      const party=parties.find(x=>x.id===p.partyId);
+      const state=officeStatus(p.terms);
+      return <a class="person-card" href={withBase('/politicians/'+p.id+'/')} data-person data-terms={JSON.stringify(p.terms.map(t=>({startDate:t.startDate,endDate:t.endDate,appointmentConfirmed:t.appointmentConfirmed,position:t.position})))}>
+        <Portrait name={p.name} portrait={p.portrait}/>
+        <div class="person-info">
+          <div class="status" data-office data-state={state}>{officeLabels[state]}</div>
+          <h2 class="person-name">{p.name}</h2>
+          <span class="small muted">{p.terms.at(-1)?.position||'公職資料待補'}</span>
+          {party && <span class="party"><span class="party-dot" style={'background:'+party.color}></span>{party.name}</span>}
+          <span class="small" style="color:var(--accent)">查看人物紀錄 →</span>
+        </div>
+      </a>
+    })}
+  </div>
+  <p class="empty" id="person-empty" hidden={politicians.length>0}>目前沒有符合條件的人物紀錄。</p>
+</section>
+<script>
+import {officeStatus} from '../lib/terms';
+import {officeLabels} from '../lib/labels';
+import type {Term} from '../lib/schema';
+const cards=Array.from(document.querySelectorAll<HTMLElement>('[data-person]'));
+const pos=document.querySelector<HTMLSelectElement>('#position')!;
+const status=document.querySelector<HTMLSelectElement>('#office-status')!;
+function filter(){
+  let count=0;
+  for(const card of cards){
+    const terms=JSON.parse(card.dataset.terms||'[]') as Term[];
+    const state=officeStatus(terms);
+    const badge=card.querySelector<HTMLElement>('[data-office]')!;
+    badge.dataset.state=state; badge.textContent=officeLabels[state];
+    card.hidden=Boolean((pos.value&&!terms.some(t=>t.position===pos.value))||(status.value&&status.value!==state));
+    if(!card.hidden) count++;
+  }
+  document.querySelector('#person-count')!.textContent='共 '+count+' 位人物 · 依姓名筆畫排序';
+  document.querySelector<HTMLElement>('#person-empty')!.hidden=count>0;
+}
+pos.addEventListener('change',filter);status.addEventListener('change',filter);filter();
+</script>
+

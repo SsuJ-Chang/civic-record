@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import {getPublicContent} from '../../lib/content';
+import {regionVillages,region} from '../../lib/geography';
+import {withBase} from '../../lib/paths';
+const {politicians,achievements}=await getPublicContent();
+const items=[
+  ...politicians.map(p=>({title:p.data.name,kind:'人物',description:p.data.education.map(e=>e.school+' '+(e.department||'')).join(' '),href:withBase('/politicians/'+p.data.id+'/'),body:p.body||''})),
+  ...achievements.map(a=>({title:a.data.title,kind:'政績',description:a.data.category||'',href:withBase('/achievements/'+a.data.id+'/'),body:a.body||''})),
+  ...regionVillages.map(v=>({title:v.name,kind:'里別',description:region?.name||'',href:withBase('/villages/'+v.id+'/'),body:''})),
+];
+---
+<BaseLayout title="站內搜尋"><div class="page-head"><h1>站內搜尋</h1><p class="muted">搜尋人物、政績與里別。</p></div>
+<label class="filter-field mb-4">關鍵字<input id="query" type="search" placeholder="輸入姓名、里名或政績關鍵字"/></label>
+<div id="search-results" data-items={JSON.stringify(items)} class="list-stack" aria-live="polite"><p class="empty">請輸入關鍵字開始搜尋。</p></div>
+<script>
+import Fuse from 'fuse.js';
+const root=document.querySelector<HTMLElement>('#search-results')!;
+const items=JSON.parse(root.dataset.items||'[]') as {title:string;kind:string;description:string;href:string;body:string}[];
+const fuse=new Fuse(items,{keys:[{name:'title',weight:3},'description','body'],threshold:.32,ignoreLocation:true});
+const query=document.querySelector<HTMLInputElement>('#query')!;
+function search(){
+ root.replaceChildren();
+ const q=query.value.trim();
+ const hits=q?fuse.search(q,{limit:80}):[];
+ if(!hits.length){const p=document.createElement('p');p.className='empty';p.textContent=q?'查無符合項目。':'請輸入關鍵字開始搜尋。';root.append(p);return;}
+ for(const {item} of hits){const a=document.createElement('a');a.className='record-card';a.href=item.href;const type=document.createElement('span');type.className='small muted';type.textContent=item.kind;const title=document.createElement('h3');title.textContent=item.title;a.append(type,title);root.append(a);}
+}
+query.addEventListener('input',search);
+</script>
+</BaseLayout>
+

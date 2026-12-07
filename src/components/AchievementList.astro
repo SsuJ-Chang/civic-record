@@ -1,0 +1,62 @@
+---
+import type {CollectionEntry} from 'astro:content';
+import AchievementStatus from './AchievementStatus.astro';
+import {statusLabels} from '../lib/labels';
+import {withBase} from '../lib/paths';
+import {districts,regionVillages} from '../lib/geography';
+interface Props {achievements:CollectionEntry<'achievements'>[];politicians:CollectionEntry<'politicians'>[];filters?:boolean}
+const {achievements,politicians,filters=false}=Astro.props;
+const categories=[...new Set(achievements.flatMap(x=>x.data.category?[x.data.category]:[]))];
+---
+<div data-achievement-list>
+{filters&&<div class="filter-bar" data-filters>
+  <label class="filter-field">關鍵字<input type="search" name="q" placeholder="搜尋政績標題或摘要"/></label>
+  <label class="filter-field">里別<select name="village"><option value="">所有里別</option>{regionVillages.map(v=><option value={v.id}>{v.name}</option>)}</select></label>
+  <label class="filter-field">分類<select name="category"><option value="">所有分類</option>{categories.map(c=><option value={c}>{c}</option>)}</select></label>
+  <label class="filter-field">狀態<select name="status"><option value="">所有狀態</option>{Object.entries(statusLabels).map(([k,v])=><option value={k}>{v}</option>)}</select></label>
+  <label class="filter-field">起始日期<input type="date" name="from"/></label>
+  <label class="filter-field">結束日期<input type="date" name="to"/></label>
+  <fieldset class="w-full"><legend class="small muted">參與人物（多選）</legend><div class="flex flex-wrap gap-3">{politicians.map(p=><label class="flex items-center gap-1"><input type="checkbox" name="person" value={p.data.id}/>{p.data.name}</label>)}</div></fieldset>
+  <button type="button" data-clear>清除篩選</button>
+</div>}
+<slot/>
+<p class="small muted mb-3" data-count aria-live="polite">共 {achievements.length} 筆紀錄</p>
+<div class="list-stack">
+  {achievements.map(({data:a,body})=><article class="record-card" data-record={a.id} data-filter={JSON.stringify({title:a.title,body:body||'',politicians:a.politicians.map(p=>p.id),villages:a.villages,category:a.category,status:a.status,dates:a.milestones.flatMap(m=>m.date?[m.date]:[])})}>
+    <div class="record-meta"><AchievementStatus status={a.status}/>{a.category&&<span>{a.category}</span>}{a.villages.map(id=><a class="village-tag" href={withBase('/villages/'+id+'/')}>{regionVillages.find(v=>v.id===id)?.name||id}</a>)}{!a.villages.length&&a.districtIds.map(id=><span class="village-tag">{districts.find(d=>d.id===id)?.name||id}</span>)}</div>
+    <h3><a href={withBase('/achievements/'+a.id+'/')}>{a.title}</a></h3>
+    <div class="person-tags">{a.politicians.map(p=>{const person=politicians.find(x=>x.data.id===p.id);return person&&<a class="person-tag" href={withBase('/politicians/'+person.data.id+'/')}>{person.data.name}</a>})}</div>
+    {body&&<p>{body.replace(/[#*_]/g,'').slice(0,130)}{body.length>130?'…':''}</p>}
+    {!a.sources.length&&<p class="small muted">尚未提供資訊來源</p>}
+  </article>)}
+</div>
+<p class="empty" data-empty hidden={achievements.length>0}>目前沒有符合條件的政績紀錄。</p>
+</div>
+<script>
+import {matchesAchievement,type FilterRecord} from '../lib/filter';
+for(const root of document.querySelectorAll<HTMLElement>('[data-achievement-list]')){
+ const filters=root.querySelector<HTMLElement>('[data-filters]'); if(!filters)continue;
+ const fields=[...filters.querySelectorAll<HTMLInputElement|HTMLSelectElement>('[name]')];
+ const params=new URLSearchParams(location.search);
+ for(const field of fields){if(field instanceof HTMLInputElement&&field.type==='checkbox')field.checked=params.getAll(field.name).includes(field.value);else if(params.has(field.name))field.value=params.get(field.name)||'';}
+ const cards=[...root.querySelectorAll<HTMLElement>('[data-record]')];
+ function filter(updateUrl:boolean){
+   const active=new URLSearchParams();
+   for(const field of fields) if(field.value && (!(field instanceof HTMLInputElement)||field.type!=='checkbox'||field.checked))active.append(field.name,field.value);
+   let count=0;
+   for(const card of cards){
+     const item=JSON.parse(card.dataset.filter||'{}') as FilterRecord;
+     card.hidden=!matchesAchievement(item,{q:active.get('q')||'',village:active.get('village')||'',category:active.get('category')||'',status:active.get('status')||'',from:active.get('from')||'',to:active.get('to')||'',people:active.getAll('person')});
+     if(!card.hidden)count++;
+   }
+   root.querySelector('[data-count]')!.textContent='共 '+count+' 筆紀錄';
+   root.querySelector<HTMLElement>('[data-empty]')!.hidden=count>0;
+   root.dispatchEvent(new CustomEvent('civic:records-filtered'));
+   if(updateUrl)history.replaceState(null,'',location.pathname+(active.size?'?'+active.toString():''));
+ }
+ filters.addEventListener('input',()=>filter(true));
+ filters.querySelector('[data-clear]')?.addEventListener('click',()=>{for(const f of fields){if(f instanceof HTMLInputElement&&f.type==='checkbox')f.checked=false;else f.value='';}filter(true);});
+ filter(false);
+}
+</script>
+

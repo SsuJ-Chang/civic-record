@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import MapView from '../../components/MapView.astro';
+import AchievementList from '../../components/AchievementList.astro';
+import {getPublicContent} from '../../lib/content';
+import {withBase} from '../../lib/paths';
+const {politicians,achievements}=await getPublicContent();
+const points=achievements.flatMap(a=>a.data.location?[{recordId:a.data.id,title:a.data.title,coordinates:a.data.location.coordinates,href:withBase('/achievements/'+a.data.id+'/'),people:a.data.politicians.map(p=>p.id)}]:[]);
+---
+<BaseLayout title="政績地圖"><div class="page-head"><h1>政績地圖</h1><p class="muted">以里界及有效座標瀏覽政績。未有座標的紀錄仍可透過下方列表查閱。</p></div><AchievementList achievements={achievements} politicians={politicians} filters><div class="mb-5"><MapView points={points} politicians={[]} personColors={politicians.map(p=>p.data)} syncRecordFilters/></div></AchievementList></BaseLayout>
+
