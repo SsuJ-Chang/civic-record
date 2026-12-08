@@ -14,7 +14,7 @@
     "path": "images/achievements/xingfu-road-bus-stop-pavement-repair/after.webp",
     "alt": "幸福路新莊高中附近公車站路面修補後的情況",
     "credit": "翁震州 Threads 貼文",
-    "license": "授權資訊未確認",
+    "license": "已獲授權（使用者確認）",
     "kind": "after"
   }],
   "milestones": [
