@@ -35,7 +35,9 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v076"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -107,12 +109,31 @@
       "url": "https://www.threads.com/@robin750215/post/DgpmILCE69x",
       "publishedDate": "2026-12-07",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：新北市新莊區衛生所",
+      "url": "https://www.openstreetmap.org/node/3187767699",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4523818,
+      25.0363957
+    ]
+  }
 }
 ---
 
@@ -121,3 +142,5 @@
 **目前進度：** 燈具已更換。
 
 **地點：** 新莊區永寧街、新莊衛生所停車場附近。
+
+**定位說明：** 地圖標示衛生所大樓位置，停車場燈具確切位置未確認。

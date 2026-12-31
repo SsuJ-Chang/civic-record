@@ -29,7 +29,9 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v079"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -100,12 +102,31 @@
       "title": "新北市觀光旅遊網：新莊運動公園",
       "url": "https://newtaipei.travel/zh-tw/attractions/detail/112376",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：新莊運動公園",
+      "url": "https://www.openstreetmap.org/way/225901789",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4493175,
+      25.0412087
+    ]
+  }
 }
 ---
 
@@ -114,3 +135,5 @@
 **目前進度：** 已回報改善方向，實際鼠患改善成效仍待追蹤。
 
 **地點：** 新莊運動公園遊具區，確切點位未確認。
+
+**定位說明：** 地圖以新莊運動公園為代表點，非鼠患或遊具的確切位置。

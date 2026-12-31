@@ -28,7 +28,9 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v012"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -58,12 +60,37 @@
       "url": "https://www.threads.com/@robin750215/post/Dgwmy7iH_NN",
       "publishedDate": "2026-12-10",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：好市多新莊店",
+      "url": "https://www.openstreetmap.org/way/431645594",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（政府開放資料）",
+      "title": "新北市門牌位置數值資料11512：建國一路138號",
+      "url": "https://data.gov.tw/dataset/168887",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4339712,
+      25.026954
+    ]
+  }
 }
 ---
 
@@ -72,3 +99,5 @@
 **目前進度：** 好市多周邊暫不增設，後港一路仍在評估，尚未確認新增站點。
 
 **地點：** 新莊區好市多周邊、建國一路及後港一路。
+
+**定位說明：** 地圖以好市多新莊店為代表點，並非已定案的 YouBike 設站位置。

@@ -14,7 +14,10 @@
   ],
   "executors": [],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v007",
+    "xinzhuang-v056"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -79,12 +82,31 @@
       "url": "https://www.threads.com/@robin750215/post/Dgh3pDnE5vJ",
       "publishedDate": "2026-12-04",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：威湧運動俱樂部",
+      "url": "https://www.openstreetmap.org/way/431875635",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4196392,
+      25.0220383
+    ]
+  }
 }
 ---
 
@@ -93,3 +115,5 @@
 **目前進度：** 已清理（依12月4日回報）。
 
 **地點：** 新莊區威湧運動俱樂部對面人行道。
+
+**定位說明：** 地圖標示威湧運動俱樂部作為對面人行道參考地標，實際堆置點未確認。 里界套疊顯示地標鄰龍安里與裕民里交界。

@@ -15,7 +15,9 @@
   ],
   "executors": [],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v076"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -45,12 +47,31 @@
       "url": "https://www.threads.com/@gf29021133/post/DhCPytWmd2A",
       "publishedDate": "2026-12-17",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：新莊慈祐宮",
+      "url": "https://www.openstreetmap.org/way/546647797",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4527496,
+      25.0346017
+    ]
+  }
 }
 ---
 
@@ -59,3 +80,5 @@
 **目前進度：** 服務處回報已達成協議；補償實際給付及修復完工尚無獨立資料確認。
 
 **地點：** 新莊慈祐宮及周邊。
+
+**定位說明：** 地圖標示慈祐宮位置，不代表個別受損點。

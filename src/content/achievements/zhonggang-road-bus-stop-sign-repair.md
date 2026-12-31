@@ -12,7 +12,9 @@
   ],
   "executors": [],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v006"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -42,12 +44,31 @@
       "url": "https://www.threads.com/@robin750215/post/DhC3GoZn_FN",
       "publishedDate": "2026-12-17",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（政府開放資料）",
+      "title": "新北市公車站位資訊：中港路72號及65號「新莊國小」站",
+      "url": "https://data.gov.tw/dataset/123091",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4554786,
+      25.038932
+    ]
+  }
 }
 ---
 
@@ -56,3 +77,5 @@
 **目前進度：** 站牌修復已完成（依本人回報）。
 
 **地點：** 新莊區中港路、新莊國小附近。
+
+**定位說明：** 地圖標示中港路72號「新莊國小」站，對向站位在65號；原回報未指明修復方向。

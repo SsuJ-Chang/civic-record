@@ -29,7 +29,9 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v043"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -115,12 +117,37 @@
       "url": "https://www.threads.com/@robin750215/post/DhkcLnMn-eg",
       "publishedDate": "2026-12-30",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：中央路",
+      "url": "https://www.openstreetmap.org/way/225906870",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：中信街",
+      "url": "https://www.openstreetmap.org/way/501772312",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4476489,
+      25.0580643
+    ]
+  }
 }
 ---
 
@@ -129,3 +156,5 @@
 **目前進度：** 已查明原因並錄案安排改善，尚未確認施工完成。
 
 **地點：** 新莊區中央路與中信街交叉口、宏匯廣場附近。
+
+**定位說明：** 地圖標示中央路與中信街交會處。

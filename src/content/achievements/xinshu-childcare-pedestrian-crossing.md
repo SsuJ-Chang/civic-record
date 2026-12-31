@@ -1,7 +1,7 @@
 ---
 {
   "id": "xinshu-childcare-pedestrian-crossing",
-  "title": "新樹公托附近路口行人安全改善",
+  "title": "新樹公共托老中心附近路口行人安全改善",
   "category": "交通與道路",
   "status": "planning",
   "politicians": [
@@ -14,7 +14,9 @@
   ],
   "executors": [],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v068"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -65,12 +67,37 @@
       "url": "https://www.threads.com/@robin750215/post/DgcKzyEEwig",
       "publishedDate": "2026-12-02",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（政府開放資料）",
+      "title": "新北市門牌位置數值資料11512：新樹路222號",
+      "url": "https://data.gov.tw/dataset/168887",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（政府機關）",
+      "title": "新北市115年度C據點名單：新莊新樹公共托老中心",
+      "url": "https://www.careyou.ntpc.gov.tw/WebUPD/agecare/Hubbased/115%E5%B9%B4%E5%BA%A6%E6%96%B0%E5%8C%97%E5%B8%82C%E5%96%AE%E4%BD%8D%E5%B7%B7%E5%BC%84%E9%95%B7%E7%85%A7%E7%AB%99%E6%B8%85%E5%96%AE%28%E6%9B%B4%E6%96%B0%E8%87%B31150831%29_26100115422833551.pdf#page=10",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4336507,
+      25.0201796
+    ]
+  }
 }
 ---
 
@@ -78,4 +105,6 @@
 
 **目前進度：** 已有會勘改善方向，未確認施工完成。
 
-**地點：** 新莊區新樹公共托育設施附近路口，路口精確位置待確認。
+**地點：** 新莊區新樹公共托老中心附近路口，路口精確位置待確認。
+
+**定位說明：** 原文「新樹公托」為新樹路222號新樹公共托老中心；地圖標示該中心，非確切路口。

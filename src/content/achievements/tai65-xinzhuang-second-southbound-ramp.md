@@ -42,7 +42,11 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v081",
+    "xinzhuang-v082",
+    "xinzhuang-v027"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -114,12 +118,37 @@
       "url": "https://ppg.ly.gov.tw/ppg/SittingRelatedDocumentQuestionsEyReply/download/agenda1/02/pdf/11/06/11/LCEWA01_110611_00386.pdf#page=6",
       "publishedDate": "2026-12-11",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：中環路二段",
+      "url": "https://www.openstreetmap.org/way/334181056",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：中正路",
+      "url": "https://www.openstreetmap.org/way/241518662",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4420023,
+      25.0339288
+    ]
+  }
 }
 ---
 
@@ -128,3 +157,5 @@
 **目前進度：** 規劃設計及經費程序進行中，預估施工期33個月，尚未確認開工。蘇巧慧參與紀錄為1月官方考察，未確認12月另有行動。
 
 **地點：** 新莊區台65線、中正路及規劃之二南出匝道。
+
+**定位說明：** 地圖標示既有台65線匝道與中正路、中環路交會區域，非新設匝道施工確切位置。 路口或代表範圍涉及營盤里、國泰里、忠孝里，里界附近未確認實際設施所在側。

@@ -45,7 +45,9 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v075"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -145,12 +147,37 @@
       "url": "https://www.threads.com/@tsungyu915/post/DgoYjKuDR2O",
       "publishedDate": "2026-12-07",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：新富三路",
+      "url": "https://www.openstreetmap.org/way/931454345",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：慈惠街",
+      "url": "https://www.openstreetmap.org/way/1425200230",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4393228,
+      25.0260226
+    ]
+  }
 }
 ---
 
@@ -159,3 +186,5 @@
 **目前進度：** 相關單位重新評估中，未見號誌變更定案。
 
 **地點：** 新莊區新富三路與慈惠街、新樹路交叉口一帶。
+
+**定位說明：** 地圖標示新富三路與慈惠街交會處為代表點，另涉及新樹路一帶。

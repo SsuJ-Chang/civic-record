@@ -28,7 +28,10 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v065",
+    "xinzhuang-v081"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -86,12 +89,31 @@
       "url": "https://ppg.ly.gov.tw/ppg/SittingRelatedDocumentQuestionsEyReply/download/agenda1/02/pdf/11/06/11/LCEWA01_110611_00386.pdf#page=7",
       "publishedDate": "2026-12-11",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（道路里程）",
+      "title": "交通小幫手：台65線3K里程牌位置",
+      "url": "https://taiwanhelper.com/road/tw65?km=0",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4421921,
+      25.0401973
+    ]
+  }
 }
 ---
 
@@ -100,3 +122,5 @@
 **目前進度：** 兩階段排水改善工程已完成（行政院12月書面確認），公路局將繼續觀察降雨期間及雨後排水情況。質詢與工程執行分開記錄。
 
 **地點：** 台65線0K至4K新莊段。
+
+**定位說明：** 地圖以台65線3K（新莊段）代表0K至4K工程範圍，不代表個別排水設施修繕點。 3K代表點位於立泰里、營盤里界附近，並非工程完整里別清單。

@@ -96,7 +96,10 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v040",
+    "xinzhuang-v036"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -227,12 +230,43 @@
       "url": "https://ppg.ly.gov.tw/ppg/SittingRelatedDocumentQuestionsEyReply/download/agenda1/02/pdf/11/06/11/LCEWA01_110611_00386.pdf#page=6",
       "publishedDate": "2026-12-11",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：文高二範圍內中美市場",
+      "url": "https://www.openstreetmap.org/way/310877807",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：文高一東界光明路",
+      "url": "https://www.openstreetmap.org/way/194463919",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：文高一北界龍安路",
+      "url": "https://www.openstreetmap.org/way/245567139",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4530982,
+      25.0426767
+    ]
+  }
 }
 ---
 
@@ -241,3 +275,5 @@
 **目前進度：** 重劃計畫書公告至2027年1月4日，後續辦理地上物拆遷補償、自動搬遷及工程作業；兩項公共設施尚未完工，第二運動中心未確認取得中央個案補助。
 
 **地點：** 新莊光華國小西側、體育園區東側兩處重劃區。
+
+**定位說明：** 同一案件包含兩處重劃區；地圖以文高二範圍內中美市場為代表點，文高一在龍安路以南、光明路西側。里別依兩處參考範圍套疊，非完整地籍範圍。 文高一光明路西側參考區為成德里；文高二市場所在地為中美里。

@@ -28,7 +28,10 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v021",
+    "xinzhuang-v042"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -93,12 +96,37 @@
       "url": "https://www.threads.com/@robin750215/post/Dgt568JjrVH",
       "publishedDate": "2026-12-09",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：天泉街",
+      "url": "https://www.openstreetmap.org/way/277556962",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：中正路",
+      "url": "https://www.openstreetmap.org/way/790881828",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4149948,
+      25.0236892
+    ]
+  }
 }
 ---
 
@@ -107,3 +135,5 @@
 **目前進度：** 已安排修復，尚未取得完工回報。
 
 **地點：** 新莊區天泉街靠近紅綠燈處。
+
+**定位說明：** 地圖標示天泉街與中正路交會處，水溝網確切位置未確認。 路口或代表範圍涉及龍鳳里、雙鳳里，里界附近未確認實際設施所在側。

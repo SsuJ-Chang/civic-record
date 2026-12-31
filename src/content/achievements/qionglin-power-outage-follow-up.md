@@ -207,12 +207,37 @@
       "url": "https://www.facebook.com/photo/?fbid=1745976376887472&set=a.522954595856329",
       "publishedDate": "2026-12-30",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：瓊林路",
+      "url": "https://www.openstreetmap.org/way/106763861",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：瓊泰路",
+      "url": "https://www.openstreetmap.org/way/245566508",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4454044,
+      25.0286307
+    ]
+  }
 }
 ---
 
@@ -223,3 +248,5 @@
 **目前進度：** 三次停電已復電，降低再次停電風險的改善方案持續追蹤，未確認後續設備措施或補償定案。
 
 **地點：** 新莊區瓊林里及瓊林路、瓊泰路一帶；第三次停電亦波及三重部分地區。
+
+**定位說明：** 地圖以瓊林路與瓊泰路交會處代表停電涉及區域，不是故障點。

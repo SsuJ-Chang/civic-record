@@ -28,7 +28,10 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v068",
+    "xinzhuang-v012"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -72,12 +75,31 @@
       "url": "https://www.wrs.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=0e3aa50f7fcd59df94761d290d291a4e&id=c1d52032a563192f",
       "publishedDate": "2026-12-21",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：潭底溝抽水站",
+      "url": "https://www.openstreetmap.org/way/444311907",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4306231,
+      25.0248033
+    ]
+  }
 }
 ---
 
@@ -86,3 +108,5 @@
 **目前進度：** 已完成部分工程，後續仍需配合抽水站及污水接管；翁震州表示將持續追蹤。
 
 **地點：** 南新莊潭底溝及其集水區，涉及新莊及樹林。
+
+**定位說明：** 地圖以提及的下游抽水站為代表點，整治工程涉及較長的水路及集水區。 代表點位於西盛里與建安里附近，並非完整集水區里別。

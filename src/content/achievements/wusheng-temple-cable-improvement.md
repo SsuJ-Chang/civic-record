@@ -82,12 +82,31 @@
       "url": "https://www.threads.com/@gf29021133/post/DhPhYz2GY_u",
       "publishedDate": "2026-12-22",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：新莊武聖廟",
+      "url": "https://www.openstreetmap.org/way/507045172",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4501079,
+      25.0337842
+    ]
+  }
 }
 ---
 
@@ -96,3 +115,5 @@
 **目前進度：** 已提出整理及地下化評估方向，尚未確認工程完成。
 
 **地點：** 新莊區文衡里武聖廟周邊。
+
+**定位說明：** 地圖標示武聖廟位置，實際纜線範圍未確認。

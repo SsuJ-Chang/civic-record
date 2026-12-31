@@ -33,7 +33,10 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v079",
+    "xinzhuang-v037"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -77,12 +80,37 @@
       "url": "https://www.threads.com/@robin750215/post/DhXWvonn6qR",
       "publishedDate": "2026-12-25",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：復興路一段",
+      "url": "https://www.openstreetmap.org/way/106763878",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：和興街",
+      "url": "https://www.openstreetmap.org/way/105466679",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4459469,
+      25.0416166
+    ]
+  }
 }
 ---
 
@@ -91,3 +119,5 @@
 **目前進度：** 養工處已進場，未確認工程完工。
 
 **地點：** 新莊區復興路一段與和興街路口、新莊棒球場旁。
+
+**定位說明：** 地圖標示復興路一段、和興街道路交會處。 路口或代表範圍涉及立德里、立功里，里界附近未確認實際設施所在側。

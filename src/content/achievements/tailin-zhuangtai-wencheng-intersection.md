@@ -167,12 +167,43 @@
       "url": "https://www.threads.com/@vincent_chu1024/post/DhFNFCnkYZ9",
       "publishedDate": "2026-12-18",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：泰林路一段",
+      "url": "https://www.openstreetmap.org/way/832970368",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：莊泰路",
+      "url": "https://www.openstreetmap.org/way/572093417",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：文程路",
+      "url": "https://www.openstreetmap.org/way/106763852",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：環泰二路",
+      "url": "https://www.openstreetmap.org/way/1586725546",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.439274,
+      25.0513751
+    ]
+  }
 }
 ---
 
@@ -181,3 +212,5 @@
 **目前進度：** 已有多項研議改善措施，尚未確認全數實施；會勘實際日期與後續各項期程待確認。
 
 **地點：** 幸福路替代道路銜接泰林路、莊泰路、文程路與環泰二路一帶，涉及新莊、泰山交通。
+
+**定位說明：** 地圖標示泰林路一段、莊泰路、文程路及環泰二路的交會區域；涉及新莊、泰山。 該交會點在泰山區，未硬填新莊里別。

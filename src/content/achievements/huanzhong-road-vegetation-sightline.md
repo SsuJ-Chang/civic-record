@@ -1,7 +1,7 @@
 ---
 {
   "id": "huanzhong-road-vegetation-sightline",
-  "title": "環中路二段聯合辦公大樓旁樹木遮蔽視線改善",
+  "title": "行政院新莊聯合辦公大樓附近樹木遮蔽視線改善",
   "category": "交通與道路",
   "status": "completed",
   "politicians": [
@@ -35,7 +35,9 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v043"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -121,12 +123,43 @@
       "url": "https://www.threads.com/@robin750215/post/DhfSOPgn2Z1",
       "publishedDate": "2026-12-28",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：行政院新莊聯合辦公大樓",
+      "url": "https://www.openstreetmap.org/way/237923929",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（政府機關）",
+      "title": "行政院新莊聯合辦公大樓交通資訊",
+      "url": "https://www.eyxjot.nat.gov.tw/ec99/rwd1321/category.asp?category_id=14",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（政府開放資料）",
+      "title": "新北市門牌位置數值資料11512：中平路439號",
+      "url": "https://data.gov.tw/dataset/168887",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4434319,
+      25.0564333
+    ]
+  }
 }
 ---
 
@@ -135,3 +168,5 @@
 **目前進度：** 遮蔽視線問題已處理（依12月28日回報）。
 
 **地點：** 新莊區環中路二段聯合辦公大樓附近。
+
+**定位說明：** 地圖標示行政院新莊聯合辦公大樓位置。原反映稱「環中路二段」，官方交通資訊為中環路三段入口，實際植栽點尚未確認。

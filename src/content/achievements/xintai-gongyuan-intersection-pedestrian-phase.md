@@ -43,7 +43,11 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v011",
+    "xinzhuang-v058",
+    "xinzhuang-v079"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -143,12 +147,37 @@
       "url": "https://www.threads.com/@robin750215/post/DhdMVvHn-aU",
       "publishedDate": "2026-12-27",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：新泰路",
+      "url": "https://www.openstreetmap.org/way/245472969",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：公園路",
+      "url": "https://www.openstreetmap.org/way/942523340",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4469628,
+      25.0384846
+    ]
+  }
 }
 ---
 
@@ -157,3 +186,5 @@
 **目前進度：** 行人專用時相已啟用；12月27日回報延長秒數仍待行政程序完成，尚未確認新秒數已實施。
 
 **地點：** 新莊區新泰路與公園路交叉口。
+
+**定位說明：** 地圖標示新泰路與公園路交會處。 路口或代表範圍涉及全泰里、立言里、立德里，里界附近未確認實際設施所在側。

@@ -136,12 +136,31 @@
       "url": "https://www.threads.com/@gf29021133/post/Dg9W1CfmdjP",
       "publishedDate": "2026-12-15",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（政府開放資料）",
+      "title": "新北市門牌位置數值資料11512：新莊路321號",
+      "url": "https://data.gov.tw/dataset/168887",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4527187,
+      25.0341394
+    ]
+  }
 }
 ---
 
@@ -150,3 +169,5 @@
 **目前進度：** 已通知現場確認與後續安全程序，未取得修繕完成回報。
 
 **地點：** 新莊區新莊路321號一帶（依林秉宥服務處說明）。
+
+**定位說明：** 地圖標示公開回報的新莊路321號門牌，為外牆事件參考位置。

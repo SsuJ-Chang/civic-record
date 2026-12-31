@@ -14,7 +14,9 @@
   ],
   "executors": [],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v002"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -79,12 +81,31 @@
       "url": "https://www.threads.com/@robin750215/post/DhhjMaPH_o8",
       "publishedDate": "2026-12-29",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（政府開放資料）",
+      "title": "新北市門牌位置數值資料11512：中正路153號",
+      "url": "https://data.gov.tw/dataset/168887",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4560699,
+      25.0366361
+    ]
+  }
 }
 ---
 
@@ -92,4 +113,6 @@
 
 **目前進度：** 已先修補，後續施作仍待確認。
 
-**地點：** 新莊區中正路153號前；未確認里別。
+**地點：** 新莊區中正路153號前（文明里）。
+
+**定位說明：** 地圖標示中正路153號門牌，為門前坑洞的參考點。

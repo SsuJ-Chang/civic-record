@@ -47,7 +47,9 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v065"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -154,12 +156,43 @@
       "url": "https://www.threads.com/@kristy.wys/post/DhhcmUJmHl4",
       "publishedDate": "2026-12-29",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：新泰路",
+      "url": "https://www.openstreetmap.org/way/276221108",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：新泰路357巷",
+      "url": "https://www.openstreetmap.org/way/909698542",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（政府開放資料）",
+      "title": "新北市門牌位置數值資料11512：新泰路357巷所屬里別",
+      "url": "https://data.gov.tw/dataset/168887",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4446088,
+      25.0424068
+    ]
+  }
 }
 ---
 
@@ -168,3 +201,5 @@
 **目前進度：** 已聯繫地主並有預定處理時間，尚未確認清除。
 
 **地點：** 新莊區新泰路357巷、新泰國中旁人行道。
+
+**定位說明：** 地圖標示新泰路357巷巷口；實際植栽位置未確認。

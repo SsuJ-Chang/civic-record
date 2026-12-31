@@ -28,7 +28,10 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v018",
+    "xinzhuang-v066"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -86,12 +89,37 @@
       "url": "https://www.threads.com/@robin750215/post/Dg2Nk5sHzGm",
       "publishedDate": "2026-12-12",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：新北大道三段",
+      "url": "https://www.openstreetmap.org/way/243537535",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：昌平街",
+      "url": "https://www.openstreetmap.org/way/1059586391",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4546663,
+      25.060373
+    ]
+  }
 }
 ---
 
@@ -100,3 +128,5 @@
 **目前進度：** 已通報權責機關，尚未取得修復或更換完成回報。
 
 **地點：** 新莊區新北大道三段與昌平街交叉口往泰山方向。
+
+**定位說明：** 地圖標示新北大道三段與昌平街交會處（告示牌確切位置未確認）。 路口或代表範圍涉及昌平里、福基里，里界附近未確認實際設施所在側。

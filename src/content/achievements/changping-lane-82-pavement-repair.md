@@ -35,7 +35,10 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v025",
+    "xinzhuang-v039"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -121,12 +124,43 @@
       "url": "https://www.threads.com/@robin750215/post/DghUhczE1al",
       "publishedDate": "2026-12-04",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：昌平街",
+      "url": "https://www.openstreetmap.org/way/217459670",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：昌平街82巷",
+      "url": "https://www.openstreetmap.org/way/230842154",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（政府開放資料）",
+      "title": "新北市門牌位置數值資料11512：昌平街82巷所屬里別",
+      "url": "https://data.gov.tw/dataset/168887",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4546353,
+      25.0536685
+    ]
+  }
 }
 ---
 
@@ -135,3 +169,5 @@
 **目前進度：** 路面改善已完成（依12月4日回報）。
 
 **地點：** 新莊區昌平街82巷。
+
+**定位說明：** 地圖標示昌平街82巷巷口；非已確認的路面凹陷精確位置。 依市府門牌資料，82巷地址分屬昌明里與昌信里。

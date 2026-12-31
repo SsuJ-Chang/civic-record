@@ -33,7 +33,9 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v028"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -111,12 +113,43 @@
       "title": "新北市觀光旅遊網：新莊青年公園地理位置",
       "url": "https://newtaipei.travel/zh-tw/attractions/detail/109696",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：新莊水源地公園",
+      "url": "https://www.openstreetmap.org/way/823673714",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（政府機關）",
+      "title": "新北市觀光旅遊網：新莊水源地",
+      "url": "https://newtaipei.travel/zh-tw/attractions/detail/110875",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（政府機關）",
+      "title": "農村發展及水土保持署：丹鳳里自主防災社區（青年公園往水源地）",
+      "url": "https://246.ardswc.gov.tw/files/113%20%E5%84%AA%E8%B3%AA%E8%87%AA%E4%B8%BB%E9%98%B2%E7%81%BD%E7%A4%BE%E5%8D%80%E9%9B%BB%E5%AD%90%E6%9B%B8.pdf#page=37",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.3997997,
+      25.0403238
+    ]
+  }
 }
 ---
 
@@ -125,3 +158,5 @@
 **目前進度：** 廢棄物已清除，監視器增設尚待確認。
 
 **地點：** 新莊青年公園水源地附近十八份坑溪，未確認實際棄置點座標。
+
+**定位說明：** 地圖標示新莊水源地公園為參考地標，不代表實際棄置位置。

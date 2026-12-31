@@ -36,7 +36,10 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v020",
+    "xinzhuang-v004"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -122,12 +125,37 @@
       "url": "https://www.threads.com/@robin750215/post/DhPWvT4jmVT",
       "publishedDate": "2026-12-22",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：新莊路",
+      "url": "https://www.openstreetmap.org/way/243288008",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "地理定位參考（OpenStreetMap）",
+      "title": "© OpenStreetMap contributors：豐年街",
+      "url": "https://www.openstreetmap.org/way/448467148",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "官方里界圖資",
+      "title": "內政部國土測繪中心：村里界圖（TWD97經緯度，1151126版）",
+      "url": "https://data.gov.tw/dataset/7438",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
   "createdAt": "2026-12-31",
   "updatedAt": "2026-12-31",
-  "draft": false
+  "draft": false,
+  "location": {
+    "type": "Point",
+    "coordinates": [
+      121.4462967,
+      25.0332484
+    ]
+  }
 }
 ---
 
@@ -136,3 +164,5 @@
 **目前進度：** 依12月22日最新說明，擬調整為較小反光鏡，未確認更換完成。
 
 **地點：** 新莊區新莊路與豐年街路口。
+
+**定位說明：** 地圖標示新莊路、豐年街交會處。 路口或代表範圍涉及海山里、全安里，里界附近未確認實際設施所在側。
