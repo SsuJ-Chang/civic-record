@@ -10,6 +10,12 @@
       "roles": [
         "coordination"
       ]
+    },
+    {
+      "id": "lin-bing-you",
+      "roles": [
+        "supervision"
+      ]
     }
   ],
   "executors": [
@@ -103,6 +109,27 @@
           "accessedDate": "2026-12-31"
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "林秉宥服務處回覆相關單位已承諾改善，將持續追蹤",
+      "status": "planning",
+      "sources": [
+        {
+          "type": "政治人物服務處公開發布（Threads）",
+          "title": "林秉宥服務處回覆泰林路環泰路違規問題",
+          "url": "https://www.threads.com/@gf29021133/post/DhFPe9kmYVD",
+          "publishedDate": "2026-12-18",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "民眾公開反映（Threads）",
+          "title": "居民反映泰林路環泰路閘道交通管制問題",
+          "url": "https://www.threads.com/@vincent_chu1024/post/DhFNFCnkYZ9",
+          "publishedDate": "2026-12-18",
+          "accessedDate": "2026-12-31"
+        }
+      ]
     }
   ],
   "sources": [
@@ -126,6 +153,20 @@
       "url": "https://www.threads.com/@robin750215/post/Dg9g5-oDvAk",
       "publishedDate": "2026-12-15",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "政治人物服務處公開發布（Threads）",
+      "title": "林秉宥服務處回覆泰林路環泰路違規問題",
+      "url": "https://www.threads.com/@gf29021133/post/DhFPe9kmYVD",
+      "publishedDate": "2026-12-18",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "民眾公開反映（Threads）",
+      "title": "居民反映泰林路環泰路閘道交通管制問題",
+      "url": "https://www.threads.com/@vincent_chu1024/post/DhFNFCnkYZ9",
+      "publishedDate": "2026-12-18",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
@@ -135,7 +176,7 @@
 }
 ---
 
-幸福路替代道路啟用後，泰林路、莊泰路、文程路、環泰二路一帶多叉路口出現車流交織。翁震州12月14日回覆說明問題，提及多名議員反映；12月15日轉述會勘結論，包括請交通局提供號誌評估、地政局規劃禁左轉與迴轉告示並加速拓寬、林口分局尖峰時段加派警力。
+幸福路替代道路啟用後，泰林路、莊泰路、文程路、環泰二路一帶多叉路口出現車流交織。翁震州12月14日回覆說明問題，提及多名議員反映；12月15日轉述會勘結論，包括請交通局提供號誌評估、地政局規劃禁左轉與迴轉告示並加速拓寬、林口分局尖峰時段加派警力。12月18日林秉宥服務處回應民眾反映閘道交通管制問題，表示相關單位會勘已承諾改善並將持續追蹤。
 
 **目前進度：** 已有多項研議改善措施，尚未確認全數實施；會勘實際日期與後續各項期程待確認。
 

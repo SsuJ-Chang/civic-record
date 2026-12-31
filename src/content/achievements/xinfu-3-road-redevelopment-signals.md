@@ -10,6 +10,10 @@
       "roles": [
         "coordination"
       ]
+    },
+    {
+      "id": "chen-dai-yin",
+      "roles": []
     }
   ],
   "executors": [
@@ -83,6 +87,27 @@
           "accessedDate": "2026-12-31"
         }
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "陳岱吟（當時為議員當選人）表示將代為轉告，未確認後續處理",
+      "status": "assessment",
+      "sources": [
+        {
+          "type": "政治人物自行發布（Threads）",
+          "title": "陳岱吟回覆居民將代為轉告",
+          "url": "https://www.threads.com/@dalewinchen242/post/DgoZTRpiMzQ",
+          "publishedDate": "2026-12-07",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "民眾公開反映（Threads）",
+          "title": "居民再次反映新樹路改道後號誌問題",
+          "url": "https://www.threads.com/@tsungyu915/post/DgoYjKuDR2O",
+          "publishedDate": "2026-12-07",
+          "accessedDate": "2026-12-31"
+        }
+      ]
     }
   ],
   "sources": [
@@ -106,6 +131,20 @@
       "url": "https://www.threads.com/@robin750215/post/DgbqW76EzrQ",
       "publishedDate": "2026-12-02",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "政治人物自行發布（Threads）",
+      "title": "陳岱吟回覆居民將代為轉告",
+      "url": "https://www.threads.com/@dalewinchen242/post/DgoZTRpiMzQ",
+      "publishedDate": "2026-12-07",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "民眾公開反映（Threads）",
+      "title": "居民再次反映新樹路改道後號誌問題",
+      "url": "https://www.threads.com/@tsungyu915/post/DgoYjKuDR2O",
+      "publishedDate": "2026-12-07",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
@@ -115,7 +154,7 @@
 }
 ---
 
-塭仔圳施工期間，新樹路部分路段改道，居民反映現有號誌造成壅塞。翁震州12月2日說明新富三路與慈惠街及新樹路口原有交通管制考量及住戶出入需求，並表示已請地政局與交通局重新觀察、研議。
+塭仔圳施工期間，新樹路部分路段改道，居民反映現有號誌造成壅塞。翁震州12月2日說明新富三路與慈惠街及新樹路口原有交通管制考量及住戶出入需求，並表示已請地政局與交通局重新觀察、研議。12月7日陳岱吟（當時為議員當選人）亦回覆居民將代為轉告，尚無後續處理結果。
 
 **目前進度：** 相關單位重新評估中，未見號誌變更定案。
 

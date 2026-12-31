@@ -11,6 +11,12 @@
         "coordination",
         "supervision"
       ]
+    },
+    {
+      "id": "wu-bing-rui",
+      "roles": [
+        "supervision"
+      ]
     }
   ],
   "executors": [
@@ -136,6 +142,20 @@
           "accessedDate": "2026-12-31"
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "title": "吳秉叡公開台電改善方向並表示將持續關注進度",
+      "status": "in_progress",
+      "sources": [
+        {
+          "type": "政治人物自行發布（Facebook）",
+          "title": "吳秉叡：瓊林地區接連停電，要求台電加速改善供電",
+          "url": "https://www.facebook.com/photo/?fbid=1745976376887472&set=a.522954595856329",
+          "publishedDate": "2026-12-30",
+          "accessedDate": "2026-12-31"
+        }
+      ]
     }
   ],
   "sources": [
@@ -180,6 +200,13 @@
       "url": "https://www.facebook.com/wongjhenjhou/posts/pfbid022FD8nm7wWJmg2eN3aYMsjjQXo6jmrkELcXmfYpbZiy1c9qJURQ2825adK9QWvdyFl",
       "publishedDate": "2026-12-30",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "政治人物自行發布（Facebook）",
+      "title": "吳秉叡：瓊林地區接連停電，要求台電加速改善供電",
+      "url": "https://www.facebook.com/photo/?fbid=1745976376887472&set=a.522954595856329",
+      "publishedDate": "2026-12-30",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
@@ -191,7 +218,7 @@
 
 12月17日、25日、29日，瓊林路、瓊泰路一帶先後發生三次無預警停電，均已復電。翁震州持續向台電反映並於12月30日邀集台電及瓊林里長開會。台電透過議員轉述的綜合說明，三次事故分別涉及鳥巢碰觸、開關故障、高壓斷線。
 
-會議提出2027年1月4日至8日特別巡視饋線，評估防鳥設備及加強修剪、導線防護；中期評估自動化開關及負載調整，長期配合塭仔圳重劃評估地下化。另曾回覆將釐清是否有設備損壞賠償或補償機制。
+會議提出2027年1月4日至8日特別巡視饋線，評估防鳥設備及加強修剪、導線防護；中期評估自動化開關及負載調整，長期配合塭仔圳重劃評估地下化。翁震州另曾回覆將釐清是否有設備損壞賠償或補償機制。吳秉叡同日亦公開台電短中長期規劃並表示要求加速改善、將持續關心進度。
 
 **目前進度：** 三次停電已復電，降低再次停電風險的改善方案持續追蹤，未確認後續設備措施或補償定案。
 

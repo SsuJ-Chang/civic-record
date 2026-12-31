@@ -11,6 +11,12 @@
         "coordination",
         "supervision"
       ]
+    },
+    {
+      "id": "lin-bing-you",
+      "roles": [
+        "coordination"
+      ]
     }
   ],
   "executors": [
@@ -42,7 +48,9 @@
     }
   ],
   "scope": "district",
-  "villages": [],
+  "villages": [
+    "xinzhuang-v076"
+  ],
   "districtIds": [
     "xinzhuang"
   ],
@@ -84,6 +92,20 @@
           "accessedDate": "2026-12-31"
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "林秉宥服務處回報通知屋主，屋主與廠商討論安全防護",
+      "status": "in_progress",
+      "sources": [
+        {
+          "type": "政治人物服務處公開發布（Threads）",
+          "title": "林秉宥服務處回報建物外牆磁磚處理",
+          "url": "https://www.threads.com/@gf29021133/post/Dg9W1CfmdjP",
+          "publishedDate": "2026-12-15",
+          "accessedDate": "2026-12-31"
+        }
+      ]
     }
   ],
   "sources": [
@@ -107,6 +129,13 @@
       "url": "https://www.threads.com/@robin750215/post/Dg9pT_rDpxx",
       "publishedDate": "2026-12-15",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "政治人物服務處公開發布（Threads）",
+      "title": "林秉宥服務處回報建物外牆磁磚處理",
+      "url": "https://www.threads.com/@gf29021133/post/Dg9W1CfmdjP",
+      "publishedDate": "2026-12-15",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
@@ -116,8 +145,8 @@
 }
 ---
 
-居民反映新莊路建物外牆磁磚掉落，危及行人。翁震州於12月14日晚間回覆協助通報里長、屋主、工務單位，翌日回報工務局已通知公所派廠商現場確認，後續按外牆飾材安全通報方式辦理。
+居民反映新莊路建物外牆磁磚掉落，危及行人。翁震州於12月14日晚間回覆協助通報里長、屋主、工務單位，翌日回報工務局已通知公所派廠商現場確認，後續按外牆飾材安全通報方式辦理。同日林秉宥服務處回報已通知屋主，下午屋主與廠商到場討論安全防護措施。
 
 **目前進度：** 已通知現場確認與後續安全程序，未取得修繕完成回報。
 
-**地點：** 新莊區新莊路沿線；公開貼文未明示確切門牌。
+**地點：** 新莊區新莊路321號一帶（依林秉宥服務處說明）。

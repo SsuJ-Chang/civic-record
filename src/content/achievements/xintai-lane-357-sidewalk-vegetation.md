@@ -10,6 +10,12 @@
       "roles": [
         "coordination"
       ]
+    },
+    {
+      "id": "wu-yi-xuan",
+      "roles": [
+        "coordination"
+      ]
     }
   ],
   "executors": [
@@ -86,6 +92,20 @@
     },
     {
       "date": "2026-12-29",
+      "title": "吳奕萱回報公所將發函並再次聯繫地主",
+      "status": "planning",
+      "sources": [
+        {
+          "type": "政治人物自行發布（Threads）",
+          "title": "吳奕萱回覆區公所聯繫地主與發函進度",
+          "url": "https://www.threads.com/@kristy.wys/post/DhhcmUJmHl4",
+          "publishedDate": "2026-12-29",
+          "accessedDate": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
       "title": "已聯繫地主，回報預計週日處理",
       "status": "planning",
       "sources": [
@@ -127,6 +147,13 @@
       "url": "https://www.threads.com/@robin750215/post/DhhzpmcH1H9",
       "publishedDate": "2026-12-29",
       "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "政治人物自行發布（Threads）",
+      "title": "吳奕萱回覆區公所聯繫地主與發函進度",
+      "url": "https://www.threads.com/@kristy.wys/post/DhhcmUJmHl4",
+      "publishedDate": "2026-12-29",
+      "accessedDate": "2026-12-31"
     }
   ],
   "images": [],
@@ -136,7 +163,7 @@
 }
 ---
 
-民眾反映新泰國中旁新泰路357巷附近人行道狹窄，雜草與樹枝影響通行。翁震州12月28日說明該地屬私人土地，由公所後續函請地主維護，12月29日回報已聯絡地主，預計週日處理。
+民眾反映新泰國中旁新泰路357巷附近人行道狹窄，雜草與樹枝影響通行。翁震州12月28日說明該地屬私人土地，由公所後續函請地主維護。12月29日吳奕萱回覆公所將發函要求維護、再次致電地主；同日稍後翁震州回報已聯絡地主，預計週日處理。
 
 **目前進度：** 已聯繫地主並有預定處理時間，尚未確認清除。
 
